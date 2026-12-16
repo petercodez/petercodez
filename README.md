@@ -1,12 +1,8 @@
 # ☄ Pedro Lourenço
 
-**`Digital Craftsman (Dev Front-End/Editor de Vídeos/Criador)`**
+**`Digital Craftsman | Back-end: Python e PHP`**
 
 <p align="justify">
-# ☄️ Pedro Lourenço
-
-`Digital Craftsman | Back-end: Python e PHP`
-
 Estudante de Ciência da Computação no UniCEUB e estagiário de TI na Polícia Federal, onde desenvolvi aplicações internas em Oracle APEX. Hoje meu foco é desenvolvimento back-end, principalmente com Python, e já trabalhei com PHP, JavaScript e SQL.
 
 Concluí os cursos de Desenvolvimento Full Stack e Front-End do SENAI, o Google Cloud Computing Foundations e o Cisco Networking Essentials. No longo prazo, quero me especializar em cibersegurança.
