@@ -3,9 +3,18 @@
 **`Digital Craftsman (Dev Front-End/Editor de Vídeos/Criador)`**
 
 <p align="justify">
-Aspirante a Desenvolvedor Full Stack com crescente formação teórica e prática em Angular e C#. Concluí o curso Full Stack do SENAI e, paralelamente, finalizo a disciplina de Programação Orientada a Objetos na faculdade de Ciência da Computação, fortalecendo meu entendimento em princípios de software.
-    
-Possuo um set de habilidades versátil, ideal para o ciclo completo de desenvolvimento: Front-end (Angular, TypeScript, HTML, CSS/Flexbox) e Back-end (C#, Node.js, API Rest e MySQL/Server). Meu objetivo é ingressar como Desenvolvedor Júnior/Estagiário em uma empresa que valorize o crescimento e a aplicação dos fundamentos de desenvolvimento em projetos reais.
+# ☄️ Pedro Lourenço
+
+`Digital Craftsman | Back-end: Python e PHP`
+
+Estudante de Ciência da Computação no UniCEUB e estagiário de TI na Polícia Federal, onde desenvolvi aplicações internas em Oracle APEX. Hoje meu foco é desenvolvimento back-end, principalmente com Python, e já trabalhei com PHP, JavaScript e SQL.
+
+Concluí os cursos de Desenvolvimento Full Stack e Front-End do SENAI, o Google Cloud Computing Foundations e o Cisco Networking Essentials. No longo prazo, quero me especializar em cibersegurança.
+
+## Projetos em destaque
+
+- **[To-Do API](https://github.com/petercodez/projeto-final-devsecops)**: API REST com Python, FastAPI, Pytest, Docker e GitHub Actions.
+- **[Mentat Bookstore](https://github.com/petercodez/projeto-final-devweb)**: livraria online com PHP, MySQL e JavaScript.
 </p>
 
 <div align="center">
